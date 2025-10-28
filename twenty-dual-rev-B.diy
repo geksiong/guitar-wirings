@@ -127,8 +127,8 @@
       <alpha>127</alpha>
       <controlPoints2>
         <point x="3.91" y="3.975"/>
-        <point x="5.3" y="3.9"/>
-        <point x="4.7" y="9.31"/>
+        <point x="5.64" y="3.97"/>
+        <point x="4.6" y="9.37"/>
         <point x="5.96" y="8.74"/>
       </controlPoints2>
       <color hex="00d600"/>
@@ -145,7 +145,7 @@
       <alpha>127</alpha>
       <controlPoints2>
         <point x="3.91" y="4.074999999999999"/>
-        <point x="6.04" y="5.23"/>
+        <point x="5.96" y="4.55"/>
         <point x="3.6" y="11.7"/>
         <point x="6.22" y="13.11"/>
       </controlPoints2>
@@ -163,7 +163,7 @@
       <alpha>127</alpha>
       <controlPoints2>
         <point x="3.91" y="4.175"/>
-        <point x="6.46" y="4.56"/>
+        <point x="6.24" y="4.609999999999999"/>
         <point x="3.45" y="11.26"/>
         <point x="6.52" y="13.11"/>
       </controlPoints2>
@@ -181,8 +181,8 @@
       <alpha>127</alpha>
       <controlPoints2>
         <point x="3.91" y="4.275"/>
-        <point x="4.9" y="4.0"/>
-        <point x="5.9" y="4.0"/>
+        <point x="4.98" y="4.42"/>
+        <point x="6.09" y="5.39"/>
         <point x="6.37" y="6.97"/>
       </controlPoints2>
       <color hex="000000"/>
@@ -326,7 +326,7 @@
       </controlPoints2>
       <color hex="ff9900"/>
       <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
+      <style>DASHED</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
       <gauge>_22</gauge>
@@ -553,7 +553,7 @@
       </controlPoints2>
       <color hex="ff9900"/>
       <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
+      <style>DASHED</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
       <gauge>_22</gauge>
@@ -1020,7 +1020,7 @@
       <style>SOLID</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
-      <gauge>_24</gauge>
+      <gauge>_22</gauge>
       <striped>false</striped>
       <stripeColor hex="ffff00"/>
     </diylc.connectivity.HookupWire>
@@ -1035,7 +1035,7 @@
       </controlPoints2>
       <color hex="ff9900"/>
       <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
+      <style>DASHED</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
       <gauge>_22</gauge>
@@ -1053,7 +1053,7 @@
       </controlPoints2>
       <color hex="ff9900"/>
       <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
+      <style>DASHED</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
       <gauge>_24</gauge>
@@ -1071,7 +1071,7 @@
       </controlPoints2>
       <color hex="ff9900"/>
       <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
+      <style>DASHED</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
       <gauge>_24</gauge>
@@ -1083,8 +1083,8 @@
       <alpha>127</alpha>
       <controlPoints2>
         <point x="6.37" y="7.27"/>
-        <point x="7.5" y="6.829999999999999"/>
-        <point x="8.0" y="7.05"/>
+        <point x="7.46" y="7.079999999999999"/>
+        <point x="7.92" y="7.36"/>
         <point x="8.600000000000001" y="8.02"/>
       </controlPoints2>
       <color hex="000000"/>
@@ -1110,7 +1110,7 @@
       <style>SOLID</style>
       <smooth>true</smooth>
       <lastUpdatePointIndex>-1</lastUpdatePointIndex>
-      <gauge>_24</gauge>
+      <gauge>_22</gauge>
       <striped>false</striped>
       <stripeColor hex="ffff00"/>
     </diylc.connectivity.HookupWire>
@@ -1119,8 +1119,8 @@
       <alpha>127</alpha>
       <controlPoints2>
         <point x="6.07" y="6.97"/>
-        <point x="6.21" y="7.55"/>
-        <point x="6.34" y="7.81"/>
+        <point x="6.21" y="7.15"/>
+        <point x="6.26" y="7.45"/>
         <point x="6.37" y="7.57"/>
       </controlPoints2>
       <color hex="000000"/>
@@ -1658,36 +1658,127 @@
       <horizontalAlignment>LEFT</horizontalAlignment>
       <value>PULL (ON2)</value>
     </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L11</name>
+      <controlPoints>
+        <point x="6.24" y="9.0"/>
+        <point x="8.735" y="9.24"/>
+      </controlPoints>
+      <firstPoint x="6.24" y="9.0"/>
+      <secondPoint x="8.735" y="9.24"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>S1 - Series/Parallel</value>
+    </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L12</name>
+      <controlPoints>
+        <point x="8.65" y="10.22"/>
+        <point x="11.145" y="10.46"/>
+      </controlPoints>
+      <firstPoint x="8.65" y="10.22"/>
+      <secondPoint x="11.145" y="10.46"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>S2 - Neck Phase</value>
+    </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L13</name>
+      <controlPoints>
+        <point x="9.35" y="13.9"/>
+        <point x="11.845" y="14.14"/>
+      </controlPoints>
+      <firstPoint x="9.35" y="13.9"/>
+      <secondPoint x="11.845" y="14.14"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>S3 - Neck Coil Split&lt;br&gt;(and Bridge Coil Split with S4)</value>
+    </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L14</name>
+      <controlPoints>
+        <point x="5.12" y="13.9"/>
+        <point x="7.615" y="14.14"/>
+      </controlPoints>
+      <firstPoint x="5.12" y="13.9"/>
+      <secondPoint x="7.615" y="14.14"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>S4 - Bridge Series/Parallel&lt;br&gt;(and Coil Split with S3)</value>
+    </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L15</name>
+      <controlPoints>
+        <point x="8.5" y="3.14"/>
+        <point x="9.415" y="3.58"/>
+      </controlPoints>
+      <firstPoint x="8.5" y="3.14"/>
+      <secondPoint x="9.415" y="3.58"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>Pickup selector is bypassed &lt;br&gt;by S2 in series</value>
+    </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L16</name>
+      <controlPoints>
+        <point x="9.0" y="3.88"/>
+        <point x="9.425" y="4.05"/>
+      </controlPoints>
+      <firstPoint x="9.0" y="3.88"/>
+      <secondPoint x="9.425" y="4.05"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>Treble</value>
+    </diylc.misc.WrapLabel>
+    <diylc.misc.WrapLabel>
+      <name>L17</name>
+      <controlPoints>
+        <point x="10.16" y="3.89"/>
+        <point x="10.865" y="4.05"/>
+      </controlPoints>
+      <firstPoint x="10.16" y="3.89"/>
+      <secondPoint x="10.865" y="4.05"/>
+      <font name="Dialog" size="24" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <value>Rhythm</value>
+    </diylc.misc.WrapLabel>
   </components>
   <groups>
     <set>
+      <diylc.passive.RadialFilmCapacitor reference="../../../components/diylc.passive.RadialFilmCapacitor"/>
+      <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[11]"/>
+      <diylc.passive.Resistor reference="../../../components/diylc.passive.Resistor"/>
+      <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[12]"/>
+    </set>
+    <set>
+      <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[13]"/>
       <diylc.passive.Resistor reference="../../../components/diylc.passive.Resistor[2]"/>
       <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[14]"/>
       <diylc.passive.RadialFilmCapacitor reference="../../../components/diylc.passive.RadialFilmCapacitor[2]"/>
-      <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[13]"/>
     </set>
     <set>
-      <diylc.shapes.Rectangle reference="../../../components/diylc.shapes.Rectangle"/>
       <diylc.misc.Label reference="../../../components/diylc.misc.Label"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[5]"/>
-      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line[4]"/>
-      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line[2]"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[4]"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[8]"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[10]"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[3]"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[9]"/>
-      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line[3]"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[2]"/>
-      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line"/>
-      <diylc.misc.Label reference="../../../components/diylc.misc.Label[6]"/>
       <diylc.misc.Label reference="../../../components/diylc.misc.Label[7]"/>
-    </set>
-    <set>
-      <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[11]"/>
-      <diylc.passive.RadialFilmCapacitor reference="../../../components/diylc.passive.RadialFilmCapacitor"/>
-      <diylc.connectivity.HookupWire reference="../../../components/diylc.connectivity.HookupWire[12]"/>
-      <diylc.passive.Resistor reference="../../../components/diylc.passive.Resistor"/>
+      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[4]"/>
+      <diylc.shapes.Rectangle reference="../../../components/diylc.shapes.Rectangle"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[9]"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[3]"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[6]"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[10]"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[8]"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[5]"/>
+      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line[2]"/>
+      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line[4]"/>
+      <diylc.misc.Label reference="../../../components/diylc.misc.Label[2]"/>
+      <diylc.connectivity.Line reference="../../../components/diylc.connectivity.Line[3]"/>
     </set>
   </groups>
   <lockedLayers/>
