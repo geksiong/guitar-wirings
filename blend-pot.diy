@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project>
+  <fileVersion>
+    <major>6</major>
+    <minor>2</minor>
+    <build>0</build>
+  </fileVersion>
+  <title>Blend Pot Wiring</title>
+  <author>gs</author>
+  <width value="29.0" unit="cm"/>
+  <height value="21.0" unit="cm"/>
+  <gridSpacing value="0.1" unit="in"/>
+  <dotSpacing>1</dotSpacing>
+  <components>
+    <diylc.passive.PotentiometerPanel>
+      <id>efa86489-4b98-4f54-bb1f-d5df4221fff7</id>
+      <name>Blend Bottom</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+        <point x="7.8" y="5.1"/>
+        <point x="8.1" y="5.1"/>
+        <point x="8.4" y="5.1"/>
+      </controlPoints>
+      <orientation>DEFAULT</orientation>
+      <taper>N</taper>
+      <bodyDiameter value="1.0" unit="in"/>
+      <spacing value="0.3" unit="in"/>
+      <lugDiameter value="0.15" unit="in"/>
+      <bodyColor hex="c0c0c0"/>
+      <borderColor hex="808080"/>
+      <nutColor hex="cbd5db"/>
+      <waferColor hex="cd8500"/>
+      <lugColor hex="b0b0b0"/>
+      <type>ThroughHole</type>
+      <showShaft>false</showShaft>
+      <view>ShaftDown</view>
+      <showMarkers>false</showMarkers>
+      <markerColor hex="808080"/>
+      <shaftLength value="0.5" unit="in"/>
+      <threadLength value="0.25" unit="in"/>
+      <bodyDepth value="0.4" unit="in"/>
+    </diylc.passive.PotentiometerPanel>
+    <diylc.passive.PotentiometerPanel>
+      <id>62fe8655-afa1-464f-8089-8ae85437ba6f</id>
+      <name>Blend Top</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+        <point x="7.8" y="3.6"/>
+        <point x="8.1" y="3.6"/>
+        <point x="8.4" y="3.6"/>
+      </controlPoints>
+      <orientation>DEFAULT</orientation>
+      <taper>M</taper>
+      <bodyDiameter value="1.0" unit="in"/>
+      <spacing value="0.3" unit="in"/>
+      <lugDiameter value="0.15" unit="in"/>
+      <bodyColor hex="c0c0c0"/>
+      <borderColor hex="808080"/>
+      <nutColor hex="cbd5db"/>
+      <waferColor hex="cd8500"/>
+      <lugColor hex="b0b0b0"/>
+      <type>ThroughHole</type>
+      <showShaft>false</showShaft>
+      <view>ShaftDown</view>
+      <showMarkers>false</showMarkers>
+      <markerColor hex="808080"/>
+      <shaftLength value="0.5" unit="in"/>
+      <threadLength value="0.25" unit="in"/>
+      <bodyDepth value="0.4" unit="in"/>
+    </diylc.passive.PotentiometerPanel>
+    <diylc.guitar.P90Pickup>
+      <id>bbacb283-cd28-42fa-8c9d-6d45196f3840</id>
+      <name>Source A</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <controlPoint x="0.0" y="0.0"/>
+      <controlPoints>
+        <point x="5.8" y="1.7"/>
+        <point x="5.8" y="1.8"/>
+        <point x="5.8" y="1.9"/>
+        <point x="5.8" y="2.0"/>
+      </controlPoints>
+      <polarity>North</polarity>
+      <labelColor hex="000000"/>
+      <color hex="d8c989"/>
+      <type>SOAP_BAR</type>
+      <poleColor hex="759daf"/>
+    </diylc.guitar.P90Pickup>
+    <diylc.electromechanical.OpenJack1__4>
+      <id>53f590e1-454e-470d-9ba1-7035d73a8b8d</id>
+      <name>Output</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints>
+        <point x="8.7" y="6.2"/>
+        <point x="9.09931776" y="6.39909249"/>
+        <point x="9.00021011" y="7.09984233"/>
+      </controlPoints>
+      <orientation>DEFAULT</orientation>
+      <angle>0</angle>
+      <type>MONO</type>
+      <showLabels>true</showLabels>
+    </diylc.electromechanical.OpenJack1__4>
+    <diylc.misc.GroundSymbol>
+      <id>01d9d853-d24f-4e10-a41c-f059f83f7fc3</id>
+      <name>GND1</name>
+      <point x="9.9" y="7.3"/>
+      <color hex="000000"/>
+      <size value="0.15" unit="in"/>
+      <type>DEFAULT</type>
+      <orientation>DEFAULT</orientation>
+      <stroke>2</stroke>
+    </diylc.misc.GroundSymbol>
+    <diylc.guitar.P90Pickup>
+      <id>97a3b881-9ab1-43a7-ab58-b49096ddec93</id>
+      <name>Source B</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <controlPoint x="0.0" y="0.0"/>
+      <controlPoints>
+        <point x="5.8" y="4.1"/>
+        <point x="5.8" y="4.2"/>
+        <point x="5.8" y="4.3"/>
+        <point x="5.8" y="4.4"/>
+      </controlPoints>
+      <polarity>North</polarity>
+      <labelColor hex="000000"/>
+      <color hex="d8c989"/>
+      <type>SOAP_BAR</type>
+      <poleColor hex="759daf"/>
+    </diylc.guitar.P90Pickup>
+    <diylc.shapes.Rectangle>
+      <id>db22a677-93ba-4596-aaa0-2679c0c0b876</id>
+      <name>RECT1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="6.6" y="0.4"/>
+        <point x="8.56850394" y="1.1480315"/>
+      </controlPoints>
+      <firstPoint x="6.6" y="0.4"/>
+      <secondPoint x="8.56850394" y="1.1480315"/>
+      <color hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <borderThickness value="0.5" unit="mm"/>
+      <length value="50.000000076000006" unit="mm"/>
+      <width value="19.0000001" unit="mm"/>
+      <mode>TwoPoints</mode>
+      <edgeRadius value="0.0" unit="mm"/>
+    </diylc.shapes.Rectangle>
+    <diylc.connectivity.Line>
+      <id>39cb81ff-1f0b-443d-aa06-1f8cc9945e87</id>
+      <name>LN1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="7.54488189" y="1.1480315"/>
+        <point x="7.54488189" y="0.99055118"/>
+        <point x="0.0" y="0.0"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <color hex="000000"/>
+      <style>SOLID</style>
+      <thickness value="0.2" unit="mm"/>
+      <arrowSize value="5.0" unit="px"/>
+      <arrowStart>false</arrowStart>
+      <arrowEnd>false</arrowEnd>
+    </diylc.connectivity.Line>
+    <diylc.connectivity.Line>
+      <id>c197b0ef-85df-418d-9acb-75c5eeab2994</id>
+      <name>LN2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="6.6" y="0.99055118"/>
+        <point x="8.56850394" y="0.99055118"/>
+        <point x="0.0" y="0.0"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <color hex="000000"/>
+      <style>SOLID</style>
+      <thickness value="0.2" unit="mm"/>
+      <arrowSize value="5.0" unit="px"/>
+      <arrowStart>false</arrowStart>
+      <arrowEnd>false</arrowEnd>
+    </diylc.connectivity.Line>
+    <diylc.connectivity.Line>
+      <id>f4e62b34-e180-4240-a145-52b570aae719</id>
+      <name>LN3</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="6.6" y="0.67559055"/>
+        <point x="8.56850394" y="0.67559055"/>
+        <point x="0.0" y="0.0"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <color hex="000000"/>
+      <style>SOLID</style>
+      <thickness value="0.2" unit="mm"/>
+      <arrowSize value="5.0" unit="px"/>
+      <arrowStart>false</arrowStart>
+      <arrowEnd>false</arrowEnd>
+    </diylc.connectivity.Line>
+    <diylc.connectivity.Line>
+      <id>698acfd6-e735-4f05-a7dc-27b185af1c50</id>
+      <name>LN4</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <points>
+        <point x="6.6" y="0.83307087"/>
+        <point x="8.56850394" y="0.83307087"/>
+        <point x="0.0" y="0.0"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <color hex="000000"/>
+      <style>SOLID</style>
+      <thickness value="0.2" unit="mm"/>
+      <arrowSize value="5.0" unit="px"/>
+      <arrowStart>false</arrowStart>
+      <arrowEnd>false</arrowEnd>
+    </diylc.connectivity.Line>
+    <diylc.connectivity.HookupWire>
+      <id>542f4f6f-999c-4d14-aa27-1d7779929b74</id>
+      <name>W1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="5.8" y="1.8"/>
+        <point x="6.4" y="2.0"/>
+        <point x="6.6" y="3.1"/>
+        <point x="8.1" y="3.6"/>
+      </controlPoints2>
+      <color hex="ff0000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>ff1a2d63-36e7-422b-b92d-729060fca2e4</id>
+      <name>W2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="5.8" y="4.2"/>
+        <point x="6.7" y="4.6"/>
+        <point x="7.0" y="6.4"/>
+        <point x="8.1" y="5.1"/>
+      </controlPoints2>
+      <color hex="ff0000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>f6f7776d-cbac-411e-8afa-5c4a9a79f91c</id>
+      <name>W3</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="7.8" y="5.1"/>
+        <point x="7.4" y="4.5"/>
+        <point x="7.9" y="3.9"/>
+        <point x="8.4" y="3.6"/>
+      </controlPoints2>
+      <color hex="ff0000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>10c65def-98d5-4143-9897-4fd5e620316f</id>
+      <name>W4</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="8.7" y="6.2"/>
+        <point x="8.2" y="6.0"/>
+        <point x="8.0" y="5.7"/>
+        <point x="7.8" y="5.1"/>
+      </controlPoints2>
+      <color hex="ff0000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>a787c902-0432-4c21-a909-7be723ffd8a8</id>
+      <name>W5</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="9.1" y="6.4"/>
+        <point x="9.5" y="6.1"/>
+        <point x="9.3" y="5.8"/>
+        <point x="8.4" y="5.1"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>7617df3a-e2b9-4f51-98a7-26bf3dc215c1</id>
+      <name>W6</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="8.4" y="5.1"/>
+        <point x="8.7" y="4.6"/>
+        <point x="8.6" y="4.2"/>
+        <point x="7.8" y="3.6"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>bff95a11-a8e6-46ad-9fa9-26f1aec3b375</id>
+      <name>W7</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="9.9" y="7.3"/>
+        <point x="9.8" y="6.9"/>
+        <point x="9.6" y="6.4"/>
+        <point x="9.1" y="6.4"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>cf5c7a87-3406-4354-a25c-4c2b3ea74d2d</id>
+      <name>W8</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="7.8" y="3.6"/>
+        <point x="6.4" y="3.2"/>
+        <point x="6.4" y="2.1"/>
+        <point x="5.8" y="1.9"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.connectivity.HookupWire>
+      <id>49f0b93b-fb02-4061-a7e2-920811687baa</id>
+      <name>W9</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="8.4" y="5.1"/>
+        <point x="7.0" y="6.5"/>
+        <point x="6.9" y="5.2"/>
+        <point x="5.8" y="4.3"/>
+      </controlPoints2>
+      <color hex="000000"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <gauge>_22</gauge>
+      <striped>false</striped>
+      <stripeColor hex="ffff00"/>
+    </diylc.connectivity.HookupWire>
+    <diylc.misc.Label>
+      <id>0f00b669-53ba-443c-b26e-558ed67f46a7</id>
+      <name>LAB1</name>
+      <point x="7.62362205" y="1.06929134"/>
+      <text>revision</text>
+      <font name="Dialog.plain" size="14" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>a3f846e1-f2f8-4316-ad8e-06558987e280</id>
+      <name>LAB2</name>
+      <point x="8.05669291" y="1.06929134"/>
+      <text>1.0.0</text>
+      <font name="Dialog.bold" size="14" style="1"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>d0c3ec72-195d-4ebd-a1e0-576242f3b550</id>
+      <name>LAB3</name>
+      <point x="6.67874016" y="1.06929134"/>
+      <text>updated</text>
+      <font name="Dialog.plain" size="14" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>270d2d91-fed8-427e-a6f2-88bb99a317c0</id>
+      <name>LAB4</name>
+      <point x="7.03307087" y="1.06929134"/>
+      <text>2026-08-29</text>
+      <font name="Dialog.bold" size="14" style="1"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>34f9ab5b-3d16-43eb-94a3-875a95938fb0</id>
+      <name>LAB5</name>
+      <point x="6.83622047" y="0.75433071"/>
+      <text>drawn by</text>
+      <font reference="../../diylc.misc.Label/font"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>e48ea978-a541-4391-9ec5-8fc33dcc0403</id>
+      <name>LAB6</name>
+      <point x="6.75748031" y="0.47874016"/>
+      <text>title</text>
+      <font reference="../../diylc.misc.Label/font"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>21a4e689-9827-410d-8b41-9f613c0c4ad2</id>
+      <name>LAB7</name>
+      <point x="7.54488189" y="0.75433071"/>
+      <text>G.S. Low</text>
+      <font name="Dialog.bold" size="14" style="1"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>c56cd899-f46b-421f-bbee-e8bc0c20fde3</id>
+      <name>LAB8</name>
+      <point x="7.54488189" y="0.55748031"/>
+      <text>Blend Pot Wiring</text>
+      <font name="SansSerif.bold" size="20" style="1"/>
+      <color hex="0000ff"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>65f9f4d2-0796-429e-9736-bb439a871845</id>
+      <name>LAB9</name>
+      <point x="6.67874016" y="0.91181102"/>
+      <text>website</text>
+      <font name="Dialog.plain" size="14" style="0"/>
+      <color hex="000000"/>
+      <horizontalAlignment>LEFT</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+    <diylc.misc.Label>
+      <id>8d9ed3d8-fc02-47c9-b362-a1090e032b7b</id>
+      <name>LAB10</name>
+      <point x="8.64488189" y="1.91181102"/>
+      <text></text>
+      <font name="Dialog.bold" size="14" style="1"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+    </diylc.misc.Label>
+  </components>
+  <groups/>
+  <groupsEx>
+    <group>
+      <componentIds>
+        <uuid>34f9ab5b-3d16-43eb-94a3-875a95938fb0</uuid>
+        <uuid>a3f846e1-f2f8-4316-ad8e-06558987e280</uuid>
+        <uuid>e48ea978-a541-4391-9ec5-8fc33dcc0403</uuid>
+        <uuid>270d2d91-fed8-427e-a6f2-88bb99a317c0</uuid>
+        <uuid>c56cd899-f46b-421f-bbee-e8bc0c20fde3</uuid>
+        <uuid>d0c3ec72-195d-4ebd-a1e0-576242f3b550</uuid>
+        <uuid>f4e62b34-e180-4240-a145-52b570aae719</uuid>
+        <uuid>65f9f4d2-0796-429e-9736-bb439a871845</uuid>
+        <uuid>db22a677-93ba-4596-aaa0-2679c0c0b876</uuid>
+        <uuid>0f00b669-53ba-443c-b26e-558ed67f46a7</uuid>
+        <uuid>21a4e689-9827-410d-8b41-9f613c0c4ad2</uuid>
+        <uuid>c197b0ef-85df-418d-9acb-75c5eeab2994</uuid>
+        <uuid>39cb81ff-1f0b-443d-aa06-1f8cc9945e87</uuid>
+        <uuid>698acfd6-e735-4f05-a7dc-27b185af1c50</uuid>
+      </componentIds>
+      <name>About</name>
+    </group>
+  </groupsEx>
+  <lockedLayers/>
+  <lockedComponents/>
+  <hiddenLayers/>
+  <font name="SansSerif.plain" size="14" style="0"/>
+</project>
